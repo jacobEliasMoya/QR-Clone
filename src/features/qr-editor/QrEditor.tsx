@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useQrColorTokens } from './qrColorTokens'
 import { QrOptions } from './QrOptions'
 import { QrPreview } from './QrPreview'
-import { DEFAULT_LOGO_SIZE, MIN_QR_MARGIN, validateQrColors, validateQrUrl } from './qrRules'
+import { DEFAULT_LOGO_SIZE, STANDARD_QR_MARGIN, validateQrColors, validateQrUrl } from './qrRules'
 import { UrlField } from './UrlField'
 import { useQrLogo } from './useQrLogo'
 
@@ -10,7 +10,7 @@ export function QrEditor() {
   const [draft, setDraft] = useState('')
   const [foregroundDraft, setForeground] = useState('')
   const [backgroundDraft, setBackground] = useState('')
-  const [margin, setMargin] = useState(MIN_QR_MARGIN)
+  const [margin, setMargin] = useState(STANDARD_QR_MARGIN)
 
   const [logoFile, setLogoFile] = useState<File | null>(null)
   const [logoSize, setLogoSize] = useState(DEFAULT_LOGO_SIZE)

@@ -8,7 +8,7 @@ import { ColorField } from '../../ui/molecules/ColorField'
 import { Disclosure } from '../../ui/molecules/Disclosure'
 import { RangeField } from '../../ui/molecules/RangeField'
 import type { QrColorTokens } from './qrColorTokens'
-import { MAX_LOGO_SIZE, MAX_QR_MARGIN, MIN_LOGO_SIZE, MIN_QR_MARGIN } from './qrRules'
+import { MAX_LOGO_SIZE, MAX_QR_MARGIN, MIN_LOGO_SIZE, MIN_QR_MARGIN, STANDARD_QR_MARGIN } from './qrRules'
 import { logoFileAccept, type QrLogoState } from './useQrLogo'
 
 type QrOptionsProps = {
@@ -76,6 +76,7 @@ export function QrOptions({
 
         <RangeField
           label="Quiet zone"
+          description={`The clear border inside the QR image. Use at least ${STANDARD_QR_MARGIN} modules for standard scanning clearance.`}
           value={margin}
           min={MIN_QR_MARGIN}
           max={MAX_QR_MARGIN}

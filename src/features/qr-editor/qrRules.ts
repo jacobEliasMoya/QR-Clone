@@ -1,7 +1,8 @@
 export const QR_PREVIEW_SIZE = 768
 export const DEFAULT_QR_EXPORT_SIZE = 2304
 export const QR_EXPORT_SIZES = [512, 1024, DEFAULT_QR_EXPORT_SIZE] as const
-export const MIN_QR_MARGIN = 4
+export const MIN_QR_MARGIN = 2
+export const STANDARD_QR_MARGIN = 4
 export const MAX_QR_MARGIN = 8
 
 export const MIN_LOGO_SIZE = 5

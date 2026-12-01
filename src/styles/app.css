@@ -324,10 +324,8 @@
 .preview-stage {
   display: grid;
   place-items: center;
-  width: min(100%, calc(var(--preview-size) + 2 * var(--preview-stage-inset)));
   margin-top: 0.8rem;
-  margin-inline: auto;
-  padding: var(--preview-stage-inset);
+  padding: 0.85rem;
   border-radius: var(--control-radius);
   background: var(--preview-stage);
 }
@@ -336,7 +334,7 @@
 .preview-artwork {
   display: grid;
   place-content: center;
-  width: 100%;
+  width: min(100%, var(--preview-size));
   aspect-ratio: 1;
 }
 
@@ -696,7 +694,12 @@
   }
 
   .preview-stage {
-    --preview-size: var(--preview-size-compact);
     margin-top: 0.6rem;
+    padding: 0.65rem;
+  }
+
+  .preview-empty,
+  .preview-artwork {
+    --preview-size: var(--preview-size-compact);
   }
 }
