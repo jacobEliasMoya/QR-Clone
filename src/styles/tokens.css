@@ -1,0 +1,70 @@
+@theme static {
+  --color-*: initial;
+
+  --color-page: #fdfcff;
+  --color-panel: #f4f0f9;
+  --color-panel-muted: #ece5f5;
+  --color-ink: #211b2b;
+  --color-ink-muted: #585064;
+
+  --color-brand: #5231d5;
+  --color-brand-hover: #4024b9;
+  --color-on-brand: #ffffff;
+  --color-info: var(--color-brand);
+  --color-success: #166534;
+  --color-danger: #9e1742;
+  --color-control: #746a83;
+
+  --color-qr-foreground: #0f172a;
+  --color-qr-background: #ffffff;
+
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+}
+
+:root {
+  --site-background: #100d15;
+  --site-glow: #302142;
+  --site-gradient-start: #17121d;
+  --site-gradient-end: #08070a;
+
+  --dark-panel: #211a2d;
+  --dark-action: #3b2c4f;
+  --dark-social-action: #30243d;
+  --dialog-backdrop: rgb(21 20 26 / 0.65);
+  --on-dark: #fbf8ff;
+  --on-dark-muted: #c3bccc;
+  --on-dark-accent: #beacff;
+
+  --preview-background: #eee8fc;
+  --preview-stage: #e5dbf8;
+  --preview-placeholder-ink: #534866;
+  --preview-disabled-background: #dcd1ee;
+  --preview-disabled-ink: #54476b;
+
+  --site-max-width: 82rem;
+  --site-gutter: clamp(16px, 4vw, 4rem);
+  --content-inline-padding: clamp(20px, 4.25vw, 4rem);
+  --content-column-gap: clamp(2.5rem, 5.5vw, 5.75rem);
+  --content-columns: minmax(0, 1fr) minmax(0, 0.86fr);
+
+  --control-min-size: 2.75rem;
+  --mobile-header-control-size: 44px;
+  --mobile-brand-size: 36px;
+  --mobile-header-height: 4.75rem;
+  --navigation-padding-block: 0.375rem;
+  --navigation-padding-inline: clamp(16px, 2vw, 1.5rem);
+  --control-radius: 0.65rem;
+  --panel-radius: 1rem;
+  --closing-radius: clamp(1.25rem, 3.5vw, 2.5rem);
+  --pill-gap: 0.75rem;
+  --pill-group-gap: 1rem;
+  --preview-size: 15rem;
+  --preview-size-compact: 13rem;
+  --preview-stage-inset: 0.375rem;
+
+  --qr-swatches:
+    #f44336, #e91e63, #9c27b0, #673ab7, #3f51b5, #2196f3,
+    #03a9f4, #00bcd4, #009688, #4caf50, #8bc34a, #cddc39,
+    #ffeb3b, #ffc107, #ff9800, #ff5722, #795548, #607d8b;
+}
